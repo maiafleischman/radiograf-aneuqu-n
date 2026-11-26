@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="En Neuquén capital, 22.184 personas votaron a Gaido para intendente y no a Koopmann para gobernador. El corte de boleta de 2023, escuela por escuela. Vista previa de la Radiografía del distrito, por Maia Fleischman (Mai en criollo).">
+<meta property="og:title" content="Radiografía de Neuquén · Mai en criollo"><meta property="og:description" content="El corte de boleta de 2023 en Neuquén capital, escuela por escuela, con datos oficiales.">
+<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Radiografía de Neuquén · Mai en criollo</title>
+</head><body>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout (Neuquén, "la boleta cortada"): cada bloque es una boleta de papel con dos talones, gobernador a la izquierda e intendente a la derecha,
+   separados por una línea de corte. Sombras planas de tinta, grano de papel y trazos de marcador mandarina: hecho a mano, nada de brillos.
+   Comunidad y sus aliados (Figueroa, Peláez) van en celeste; el MPN y sus aliados (Koopmann, Gaido) en verde mate. */
+:root {
+  --celeste:#5B8DB8; --mandarina:#F26B3A; --tinta:#1F2430; --papel:#F7F2E9; --verde:#2E8B6A;
+  --bg:#F7F2E9; --fg:#1F2430; --muted:#5c6170; --line:#d6cdbb; --hoja:#fffdf7; --sombra:#1F2430; --track:#ebe4d5; --mapfill:#e7dfcf; --rio:#b8cde0;
+  --com:#5B8DB8; --mpn:#2E8B6A; --cum:#a08f6f; --otros:#b3aa98; --brand:#5B8DB8; --accent:#F26B3A;
+  --hero:#1F2430; --hero-fg:#F7F2E9; --hero-muted:#b9bcc6; --postit:#f6e7b0; --postit-fg:#1F2430;
+  --f-display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif; --f-body:"Inter","Segoe UI",system-ui,sans-serif; --f-mono:"IBM Plex Mono",ui-monospace,"Cascadia Mono",monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg:#161a22; --fg:#F2EDE3; --muted:#a7acb8; --line:#353c4b; --hoja:#1f2430; --sombra:#07090d; --track:#2a303d; --mapfill:#2a3140; --rio:#35506b;
+    --com:#7FA8CE; --mpn:#4fb08c; --cum:#bfae8b; --otros:#6f7686; --brand:#7FA8CE; --accent:#F5845B; --hero:#0f1218; --hero-fg:#F2EDE3; --hero-muted:#a7acb8;
+    --postit:#4a4430; --postit-fg:#F2EDE3; color-scheme:dark; }
+}
+:root[data-theme="dark"] { --bg:#161a22; --fg:#F2EDE3; --muted:#a7acb8; --line:#353c4b; --hoja:#1f2430; --sombra:#07090d; --track:#2a303d; --mapfill:#2a3140; --rio:#35506b;
+  --com:#7FA8CE; --mpn:#4fb08c; --cum:#bfae8b; --otros:#6f7686; --brand:#7FA8CE; --accent:#F5845B; --hero:#0f1218; --hero-fg:#F2EDE3; --hero-muted:#a7acb8;
+  --postit:#4a4430; --postit-fg:#F2EDE3; color-scheme:dark; }
+
+body { background:var(--bg); color:var(--fg); font-family:var(--f-body); font-size:16px; line-height:1.6;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.5 0 0 0 0 0.45 0 0 0 0 0.4 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23g)'/%3E%3C/svg%3E"); }
+.band { padding-block:3.2rem; }
+.inner { max-width:56rem; margin-inline:auto; display:flex; flex-direction:column; gap:1.25rem;
+  padding-left:max(16px, env(safe-area-inset-left, 0px)); padding-right:max(16px, env(safe-area-inset-right, 0px)); }
+.hero { background-color:var(--hero); color:var(--hero-fg); --muted:var(--hero-muted); --brand:#7FA8CE;
+  margin-top:calc(-1 * env(safe-area-inset-top, 0px)); padding-top:calc(env(safe-area-inset-top, 0px) + 2rem); padding-bottom:3.4rem; }
+.celeste { background-color:var(--celeste); color:var(--papel); --muted:#e8eef5; }
+h1, h2, h3 { font-family:var(--f-display); font-weight:800; letter-spacing:-.025em; line-height:1.05; text-wrap:balance; margin:0; }
+h1 { font-size:clamp(1.7rem, 4.6vw, 2.6rem); max-width:24ch; }
+h2 { font-size:clamp(1.6rem, 4.4vw, 2.3rem); max-width:24ch; }
+h3 { font-size:1.12rem; letter-spacing:-.01em; }
+h2 em, h1 em { font-style:normal; color:var(--brand); }
+p { margin:0; max-width:62ch; }
+.lead { font-size:1.1rem; }
+.small { font-size:.86rem; } .muted { color:var(--muted); }
+.eyebrow { font-family:var(--f-mono); font-size:.75rem; letter-spacing:.08em; text-transform:uppercase; color:var(--brand); }
+.src { font-family:var(--f-mono); font-size:.7rem; letter-spacing:.04em; color:var(--muted); text-transform:uppercase; line-height:1.5; }
+.num { font-variant-numeric:tabular-nums; }
+
+/* encabezado */
+.top { display:flex; align-items:center; justify-content:space-between; gap:1rem; flex-wrap:wrap; }
+.marca { display:flex; align-items:center; gap:.7rem; }
+.stamp { font-family:var(--f-mono); font-size:.68rem; letter-spacing:.08em; text-transform:uppercase; border:1.5px solid currentColor; padding:.15rem .5rem; border-radius:3px; transform:rotate(-3deg); color:var(--accent); }
+.brand { display:flex; align-items:center; gap:.45rem; text-decoration:none; color:inherit; }
+.brand svg { width:22px; height:auto; }
+.brand span { font-family:var(--f-display); font-weight:500; font-size:1.05rem; }
+.brand b { font-family:var(--f-display); font-weight:800; font-size:1.05rem; color:var(--brand); letter-spacing:-.02em; }
+
+/* la boleta: papel, borde de tinta, sombra plana */
+.boleta { background:var(--hoja); color:var(--fg); border:2px solid var(--fg); border-radius:6px; box-shadow:6px 6px 0 var(--sombra); position:relative; min-width:0; }
+.hero .boleta { --fg:var(--tinta); --muted:#5c6170; background:var(--papel); border-color:var(--papel); box-shadow:7px 7px 0 var(--celeste); color:var(--tinta); }
+.cabezal { display:flex; justify-content:space-between; gap:.5rem 1rem; flex-wrap:wrap; padding:.55rem 1rem; border-bottom:2px solid var(--fg);
+  font-family:var(--f-mono); font-size:.68rem; letter-spacing:.07em; text-transform:uppercase; }
+.talones { display:grid; grid-template-columns:minmax(0, 1fr) minmax(0, 1fr); position:relative; }
+.talones > div { padding:1rem 1.1rem 1.2rem; display:flex; flex-direction:column; gap:.3rem; min-width:0; }
+.talones > div + div { border-left:2px dashed var(--fg); }
+.talones::before, .talones::after { content:""; position:absolute; left:50%; width:18px; height:18px; margin-left:-9px; border-radius:50%; background:var(--hero); border:2px solid var(--papel); }
+.talones::before { top:-10px; clip-path:inset(50% 0 0 0); } .talones::after { bottom:-10px; clip-path:inset(0 0 50% 0); }
+.cat { font-family:var(--f-mono); font-size:.68rem; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); }
+.cand { font-family:var(--f-display); font-weight:800; font-size:clamp(1.25rem, 4vw, 1.9rem); letter-spacing:-.03em; line-height:1; display:flex; align-items:center; gap:.5rem; }
+.cand .tilde { width:28px; height:28px; flex:none; }
+.part { font-size:.82rem; color:var(--muted); }
+.pct { font-family:var(--f-mono); font-size:.9rem; }
+.tijera { position:absolute; left:50%; top:50%; transform:translate(-50%, -50%) rotate(-90deg); background:var(--papel); padding:0 .4rem; font-family:var(--f-mono);
+  font-size:.62rem; letter-spacing:.1em; text-transform:uppercase; color:var(--accent); white-space:nowrap; }
+
+.hero-grid { display:grid; grid-template-columns:minmax(0, 1.05fr) minmax(0, 1fr); gap:2rem; align-items:center; }
+@media (max-width: 46rem) { .hero-grid { grid-template-columns:1fr; } }
+.cifra { position:relative; display:inline-block; font-family:var(--f-display); font-weight:800; font-size:clamp(4.2rem, 15vw, 7.6rem); line-height:.9; letter-spacing:-.05em;
+  color:#7FA8CE; font-variant-numeric:tabular-nums; }
+.cifra svg { position:absolute; left:-6%; top:-14%; width:112%; height:128%; overflow:visible; pointer-events:none; }
+.cifra svg path { fill:none; stroke:var(--accent); stroke-width:3.5; stroke-linecap:round; }
+.hero-txt { display:flex; flex-direction:column; gap:1rem; min-width:0; }
+.byline { font-family:var(--f-mono); font-size:.76rem; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); }
+.byline b { color:var(--hero-fg); font-weight:500; }
+
+/* mariposa: gobernador a la izquierda, intendente a la derecha */
+.mariposa { display:flex; flex-direction:column; gap:.35rem; padding:1rem 1.1rem 1.2rem; }
+.m-head, .m-row { display:grid; grid-template-columns:minmax(0, 1fr) 8.5rem minmax(0, 1fr); gap:.6rem; align-items:center; }
+.m-head { font-family:var(--f-mono); font-size:.68rem; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); padding-bottom:.3rem; border-bottom:1.5px solid var(--line); }
+.m-head span:first-child { text-align:right; } .m-head span:nth-child(2) { text-align:center; }
+.m-row { padding-block:.35rem; border-bottom:1px solid var(--line); }
+.m-row:last-child { border-bottom:0; }
+.m-lbl { text-align:center; font-family:var(--f-display); font-weight:800; font-size:.92rem; line-height:1.15; letter-spacing:-.01em; }
+.m-side { display:flex; flex-direction:column; gap:.2rem; min-width:0; }
+.m-side.izq { align-items:flex-end; text-align:right; }
+.m-name { font-size:.8rem; line-height:1.2; color:var(--muted); }
+.m-bar { display:flex; align-items:center; gap:.4rem; width:100%; }
+.izq .m-bar { flex-direction:row-reverse; }
+.m-bar i { display:block; height:16px; border-radius:2px; }
+.m-bar b { font-family:var(--f-mono); font-weight:500; font-size:.8rem; white-space:nowrap; font-variant-numeric:tabular-nums; }
+@media (max-width: 36rem) { .m-head, .m-row { grid-template-columns:minmax(0, 1fr) minmax(0, 1fr); }
+  .m-lbl { grid-column:1 / -1; grid-row:1; text-align:left; } .m-head span:nth-child(2) { display:none; } }
+
+.postit { background:var(--postit); color:var(--postit-fg); padding:1rem 1.1rem; max-width:22rem; transform:rotate(-1.6deg); box-shadow:4px 4px 0 var(--sombra);
+  position:relative; font-size:.95rem; line-height:1.45; align-self:flex-end; }
+.postit::before { content:""; position:absolute; top:-10px; left:50%; width:84px; height:20px; margin-left:-42px; background:color-mix(in srgb, var(--celeste) 45%, transparent); transform:rotate(2deg); }
+.postit b { font-family:var(--f-display); font-weight:800; }
+
+/* mapa */
+.mapgrid { display:grid; grid-template-columns:minmax(0, 1.65fr) minmax(0, 1fr); gap:1rem; padding:1rem 1.1rem 1.2rem; }
+@media (max-width: 46rem) { .mapgrid { grid-template-columns:1fr; } }
+.mapa { width:100%; height:auto; display:block; }
+.mapa .ejido { fill:var(--mapfill); stroke:var(--fg); stroke-width:1.5; stroke-opacity:.5; }
+.mapa .rio-txt { font-family:var(--f-mono); font-size:15px; letter-spacing:.2em; fill:var(--muted); text-transform:uppercase; }
+.mapa .esc { cursor:pointer; }
+.mapa .esc:focus-visible { outline:none; }
+.mapa .esc:focus-visible .aro, .mapa .esc.sel .aro { stroke:var(--accent); stroke-width:4; }
+.mapa .aro { fill:none; stroke:var(--hoja); stroke-width:1.5; }
+.chips { display:flex; flex-wrap:wrap; gap:.4rem; }
+.chip { font:inherit; font-family:var(--f-mono); font-size:.74rem; letter-spacing:.04em; padding:.35rem .75rem; border-radius:999px; border:1.5px solid var(--fg); background:transparent; color:var(--fg); cursor:pointer; }
+.chip[aria-pressed="true"] { background:var(--fg); color:var(--hoja); }
+.chip:focus-visible, button:focus-visible, a:focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+.ley { display:flex; flex-wrap:wrap; gap:.4rem 1rem; font-size:.8rem; color:var(--muted); }
+.ley span { display:inline-flex; align-items:center; gap:.4rem; }
+.ley i { width:12px; height:12px; border-radius:50%; display:inline-block; }
+.ley i.media { border-radius:12px 0 0 12px; width:6px; } .ley i.media + i.media { border-radius:0 12px 12px 0; margin-left:-.4rem; }
+.ficha { border-left:2px dashed var(--line); padding-left:1rem; display:flex; flex-direction:column; gap:.6rem; min-width:0; }
+@media (max-width: 46rem) { .ficha { border-left:0; border-top:2px dashed var(--line); padding-left:0; padding-top:1rem; } }
+.ficha .who { font-family:var(--f-display); font-weight:800; font-size:1.15rem; line-height:1.15; letter-spacing:-.01em; }
+.mini { display:grid; grid-template-columns:minmax(0, 1fr) minmax(0, 1fr); border:1.5px solid var(--fg); border-radius:4px; }
+.mini > div { padding:.55rem .65rem; display:flex; flex-direction:column; gap:.35rem; min-width:0; }
+.mini > div + div { border-left:1.5px dashed var(--fg); }
+.fila { display:flex; flex-direction:column; gap:.1rem; }
+.fila span { display:flex; justify-content:space-between; gap:.4rem; font-size:.76rem; line-height:1.2; }
+.fila span b { font-family:var(--f-mono); font-weight:500; font-variant-numeric:tabular-nums; }
+.fila i { display:block; height:7px; border-radius:2px; }
+.lock { border:1.5px dashed var(--line); border-radius:4px; padding:.6rem .7rem; display:flex; flex-direction:column; gap:.3rem; }
+.lock .ghost { display:flex; flex-direction:column; gap:.3rem; filter:blur(3px); opacity:.6; }
+.lock .ghost i { display:block; height:8px; border-radius:2px; background:var(--track); }
+
+/* oeste → este */
+.dispersion { width:100%; height:auto; display:block; }
+.dispersion text { font-family:var(--f-mono); fill:var(--muted); font-size:13px; }
+.dispersion .eje { stroke:var(--line); stroke-width:1.5; }
+.dispersion .pto { fill:var(--mpn); fill-opacity:.75; stroke:var(--hoja); stroke-width:1.5; }
+.dispersion .prom { stroke:var(--accent); stroke-width:3; stroke-linecap:round; }
+.dispersion .prom-txt { fill:var(--fg); font-size:14px; font-weight:500; }
+.cuadro { padding:1rem 1.1rem 1.2rem; display:flex; flex-direction:column; gap:.8rem; }
+
+/* los otros cortes */
+.cortes { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:1.4rem; }
+@media (max-width: 52rem) { .cortes { grid-template-columns:1fr; } }
+.par .talones > div { padding:.8rem .9rem 1rem; }
+.par .talones::before, .par .talones::after { background:var(--bg); border-color:var(--fg); }
+.par .big { font-family:var(--f-display); font-weight:800; font-size:1.7rem; letter-spacing:-.03em; line-height:1; font-variant-numeric:tabular-nums; }
+.par .pie { padding:.7rem .9rem .9rem; border-top:2px solid var(--fg); font-size:.9rem; line-height:1.4; }
+.par .pie b { color:var(--accent); font-family:var(--f-mono); font-weight:500; }
+
+.extranjeros { display:grid; grid-template-columns:auto minmax(0, 1fr); gap:1.2rem; align-items:center; padding:1.1rem; }
+@media (max-width: 36rem) { .extranjeros { grid-template-columns:1fr; } }
+.extranjeros .big { font-family:var(--f-display); font-weight:800; font-size:clamp(2.6rem, 9vw, 3.6rem); line-height:.9; letter-spacing:-.04em; color:var(--brand); font-variant-numeric:tabular-nums; }
+
+/* Concejo */
+.hemi { width:100%; max-width:26rem; height:auto; display:block; margin-inline:auto; }
+.hemi text { font-family:var(--f-display); font-weight:800; fill:var(--fg); }
+
+/* informe completo */
+.toc { display:grid; grid-template-columns:repeat(auto-fit, minmax(15rem, 1fr)); gap:1rem; }
+.cap { padding:1rem 1.1rem; display:flex; flex-direction:column; gap:.4rem; }
+.cap .n { font-family:var(--f-mono); font-size:.7rem; letter-spacing:.08em; color:var(--muted); }
+.cap .tag { font-family:var(--f-mono); font-size:.7rem; letter-spacing:.04em; text-transform:uppercase; color:var(--accent); margin-top:auto; }
+.cap:not(.open) { box-shadow:none; border-style:dashed; }
+.cap .blur { display:flex; flex-direction:column; gap:.3rem; filter:blur(2.5px); }
+.cap .blur span { display:block; height:7px; border-radius:2px; background:var(--track); }
+
+/* pedido */
+.celeste ul { margin:0; padding-left:1.2rem; display:flex; flex-direction:column; gap:.3rem; }
+.acc { display:flex; flex-wrap:wrap; gap:.8rem; align-items:center; }
+.btn { background:var(--papel); color:var(--tinta); text-decoration:none; font-weight:600; padding:.7rem 1.1rem; border-radius:4px; border:2px solid var(--tinta); box-shadow:4px 4px 0 var(--tinta); }
+.handle { font-family:var(--f-mono); }
+.acc button { font:inherit; font-size:.85rem; background:transparent; color:inherit; border:1.5px solid currentColor; border-radius:4px; padding:.45rem .8rem; cursor:pointer; }
+.fuentes ul { margin:0; padding-left:1.1rem; display:flex; flex-direction:column; gap:.4rem; font-size:.86rem; color:var(--muted); }
+.fuentes a { color:var(--fg); }
+footer { display:flex; justify-content:space-between; flex-wrap:wrap; gap:.6rem; font-family:var(--f-mono); font-size:.72rem; letter-spacing:.04em; color:var(--muted); border-top:1.5px solid var(--line); padding-top:1rem; }
+footer a { color:inherit; }
+@media (prefers-reduced-motion: no-preference) { .boleta.entra { animation:entra .6s ease-out both; } }
+@keyframes entra { from { transform:translateY(8px) rotate(-.6deg); } to { transform:none; } }
+</style>
+
+<!-- portada: banda Tinta -->
+<header class="hero">
+  <div class="inner" style="gap:1.6rem">
+    <div class="top">
+      <span class="eyebrow">Datos electorales</span>
+      <div class="marca">
+        <span class="stamp">Vista previa</span>
+        <a class="brand" href="https://instagram.com/maiencriollo" aria-label="Mai en criollo en Instagram">
+          <svg viewBox="34 34 88 120" aria-hidden="true">
+            <defs><clipPath id="pinlogo"><path d="M78 150 C 56 120, 38 102, 38 78 a40 40 0 0 1 80 0 c0 24 -18 42 -40 72z"/></clipPath></defs>
+            <path d="M78 150 C 56 120, 38 102, 38 78 a40 40 0 0 1 80 0 c0 24 -18 42 -40 72z" fill="#5B8DB8"/>
+            <g clip-path="url(#pinlogo)">
+              <g transform="translate(78 92)" stroke="#F7F2E9" stroke-width="4" stroke-linecap="round">
+                <line y1="-18" y2="-34" transform="rotate(-67.5)"/><line y1="-18" y2="-34" transform="rotate(-45)"/><line y1="-18" y2="-34" transform="rotate(-22.5)"/><line y1="-18" y2="-34"/><line y1="-18" y2="-34" transform="rotate(22.5)"/><line y1="-18" y2="-34" transform="rotate(45)"/><line y1="-18" y2="-34" transform="rotate(67.5)"/>
+              </g>
+              <circle cx="78" cy="92" r="14" fill="#F7F2E9"/>
+              <rect x="30" y="92" width="100" height="70" fill="#F26B3A"/>
+            </g>
+          </svg>
+          <span>en</span><b>criollo</b>
+        </a>
+      </div>
+    </div>
+
+    <span class="eyebrow">Radiografía de Neuquén capital · Elecciones del 16 de abril de 2023</span>
+    <div class="hero-grid">
+      <div class="hero-txt">
+        <div class="cifra" aria-label="22.184">
+          <span id="cuenta">22.184</span>
+          <svg viewBox="0 0 400 160" preserveAspectRatio="none" aria-hidden="true"><path d="M34 96 C 18 34, 150 6, 262 12 C 366 18, 398 54, 384 100 C 368 142, 236 158, 136 150 C 58 144, 10 124, 24 84 C 32 60, 74 40, 124 30"/></svg>
+        </div>
+        <h1>personas votaron a Gaido para intendente <em>y no a Koopmann para gobernador</em></h1>
+        <p class="lead">Los dos eran del MPN. Fue la misma boleta, en la misma mesa y el mismo día. En la capital, Mariano Gaido ganó la intendencia con comodidad, mientras Rolando Figueroa le ganaba la gobernación al MPN. Te cuento dónde pasó y cuánto, escuela por escuela, con los datos oficiales.</p>
+        <p class="byline">Investigación y datos: <b>Maia Fleischman</b></p>
+      </div>
+      <div class="boleta entra" role="img" aria-label="Lo que más votó la capital: Figueroa para gobernador y Gaido para intendente">
+        <div class="cabezal"><span>Boleta única electrónica</span><span>Neuquén capital</span></div>
+        <div class="talones">
+          <div><span class="cat">Gobernador/a</span>
+            <span class="cand"><svg class="tilde" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 17 C 9 20, 11 23, 13 26 C 17 17, 22 10, 28 5" fill="none" stroke="#F26B3A" stroke-width="3.5" stroke-linecap="round"/></svg><span style="color:var(--celeste)">Figueroa</span></span>
+            <span class="part">Comunidad y aliados</span><span class="pct" id="h-fig"></span></div>
+          <div><span class="cat">Intendente</span>
+            <span class="cand"><svg class="tilde" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 17 C 9 20, 11 23, 13 26 C 17 17, 22 10, 28 5" fill="none" stroke="#F26B3A" stroke-width="3.5" stroke-linecap="round"/></svg><span style="color:var(--verde)">Gaido</span></span>
+            <span class="part">MPN y aliados</span><span class="pct">45,77 %</span></div>
+          <span class="tijera" aria-hidden="true">corte de boleta</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- los dos lados de la boleta -->
+  <section class="band" aria-labelledby="t1">
+    <div class="inner">
+      <span class="eyebrow">La boleta, de los dos lados</span>
+      <h2 id="t1">El MPN sacó 15 puntos más <em>para intendente que para gobernador</em></h2>
+      <p>En Neuquén se vota con una sola boleta y se elige un candidato por categoría. Mirá cada espacio de los dos lados: a la izquierda, cuánto sacó para gobernador en la capital; a la derecha, cuánto sacó para intendente.</p>
+      <div class="boleta">
+        <div class="mariposa">
+          <div class="m-head"><span>Gobernador · en la capital</span><span>Espacio</span><span>Intendente</span></div>
+          <div id="mariposa"></div>
+        </div>
+      </div>
+      <div class="postit" role="note"><b>Traducción:</b> lo que el MPN perdió en la boleta de gobernador, Comunidad lo ganó. Casi la misma cantidad de votos se pasó de un lado al otro.</div>
+      <span class="src">Intendente: escrutinio definitivo, Junta Electoral Provincial (Acuerdo 406/23, Anexo II). Gobernador en la capital: suma propia de las 651 mesas de la capital, escrutinio definitivo por mesa. % sobre votos afirmativos</span>
+    </div>
+  </section>
+
+  <!-- el mapa -->
+  <section class="band" aria-labelledby="t2" style="padding-top:0">
+    <div class="inner">
+      <span class="eyebrow">El mapa · Las escuelas donde se vota</span>
+      <h2 id="t2">En <span id="t2-n">103</span> de 106 escuelas, <em>ganaron Figueroa y Gaido a la vez</em></h2>
+      <p>Cada círculo es una escuela; cuanto más grande, más gente vota ahí. La mitad izquierda muestra quién ganó para gobernador y la derecha, para intendente. Tocá una para ver cómo votó.</p>
+      <div class="boleta">
+        <div class="cabezal"><div class="chips" role="group" aria-label="Qué mostrar en el mapa">
+          <button class="chip" type="button" data-modo="gan" aria-pressed="true">Quién ganó cada boleta</button>
+          <button class="chip" type="button" data-modo="corte" aria-pressed="false">Cuánto se cortó</button>
+        </div><div class="ley" id="ley"></div></div>
+        <div class="mapgrid">
+          <svg class="mapa" id="mapa" role="group" aria-label="Mapa de Neuquén capital con las escuelas donde se vota"></svg>
+          <div class="ficha" id="ficha" aria-live="polite"></div>
+        </div>
+      </div>
+      <span class="src">Escrutinio definitivo por mesa 2023 y mesas por establecimiento, Junta Electoral Provincial de Neuquén. Ubicación de las escuelas: OpenStreetMap, a partir de la dirección oficial. <span id="sin-ubicar"></span></span>
+    </div>
+  </section>
+
+  <!-- oeste a este -->
+  <section class="band" aria-labelledby="t3" style="padding-top:0">
+    <div class="inner">
+      <span class="eyebrow">¿Dónde se cortó más?</span>
+      <h2 id="t3">En todas las escuelas Gaido sacó más que Koopmann: <em>entre <span id="t3-min">8</span> y <span id="t3-max">18</span> puntos</em></h2>
+      <p>No fue un barrio: fue toda la ciudad. Igual hay una diferencia: en el oeste se cortó más que en el centro. Cada punto es una escuela, ubicada de oeste a este como en el mapa.</p>
+      <div class="boleta"><div class="cuadro">
+        <svg class="dispersion" id="disp" role="img" aria-label="Puntos de diferencia entre Gaido y Koopmann en cada escuela, de oeste a este"></svg>
+        <p class="small muted" id="disp-txt"></p>
+      </div></div>
+      <span class="src">Diferencia = % de Gaido para intendente − % de Koopmann para gobernador en la misma escuela, sobre el total de votos. Cálculo propio con el escrutinio definitivo por mesa</span>
+    </div>
+  </section>
+
+  <!-- otros cortes -->
+  <section class="band" aria-labelledby="t4" style="padding-top:0">
+    <div class="inner">
+      <span class="eyebrow">Los otros cortes</span>
+      <h2 id="t4">No fue solo el MPN: <em>casi todos cortaron</em></h2>
+      <p>Como cada persona elige en las dos categorías, la diferencia entre una y otra es lo mínimo que cambió su voto. Mirá tres casos más, en las mismas mesas.</p>
+      <div class="cortes" id="cortes"></div>
+      <div class="boleta extranjeros">
+        <span class="big" id="ext-n">1.157</span>
+        <div style="display:flex;flex-direction:column;gap:.35rem;min-width:0">
+          <h3>¿Sabías que hubo gente que votó solo intendente?</h3>
+          <p class="small">Son las personas extranjeras con residencia en la ciudad: en Neuquén pueden votar intendente y concejales, pero no gobernador. Votaron en <span id="ext-m">11</span> mesas propias, y <span id="ext-g"></span> eligió a Gaido.</p>
+        </div>
+      </div>
+      <span class="src">Escrutinio definitivo por mesa (Junta Electoral Provincial). Extranjeros: mesas 7000 a 7010, solo con categorías municipales (Ley provincial 3053)</span>
+    </div>
+  </section>
+
+  <!-- concejo -->
+  <section class="band" aria-labelledby="t5" style="padding-top:0">
+    <div class="inner">
+      <span class="eyebrow">El Concejo Deliberante · 18 bancas</span>
+      <h2 id="t5">Ningún espacio <em>tiene la mitad del Concejo</em></h2>
+      <p>En 2023 se renovaron las 18 bancas. Si se agrupan las listas según a qué candidato a intendente acompañaban, las de Gaido suman 7: les faltan 3 para llegar a la mitad más uno.</p>
+      <div class="boleta" style="padding:1.1rem">
+        <svg class="hemi" id="hemi" role="img" aria-label="Semicírculo de 18 bancas del Concejo Deliberante de Neuquén"></svg>
+        <div class="ley" id="hemi-ley" style="justify-content:center"></div>
+      </div>
+      <span class="src">Acuerdo 406/23 de la Junta Electoral Provincial, concejales electos de Neuquén. Es por la lista de cada concejal: los bloques de hoy pueden ser distintos</span>
+    </div>
+  </section>
+
+  <!-- en qué te cambia -->
+  <section class="band" aria-labelledby="t6" style="padding-top:0">
+    <div class="inner">
+      <span class="eyebrow">¿Y esto en qué te cambia?</span>
+      <h2 id="t6">En 2027 se vuelve a votar gobernador e intendente, <em>y la capital ya mostró que separa las dos cosas</em></h2>
+      <p>Desde 1983, el MPN había ganado todas las elecciones a gobernador. En 2023 perdió, y la capital fue clave: Figueroa sacó ahí 11.219 votos más que Koopmann, más de lo que necesitó en toda la provincia (le ganó por 10.171). Pero la misma ciudad reeligió a un intendente del MPN. Traducción: en la capital, un candidato a intendente no arrastra a su candidato a gobernador, ni al revés.</p>
+      <span class="src">Escrutinio definitivo, Junta Electoral Provincial (Acuerdo 406/23, Anexo II): Figueroa 148.136, Koopmann 137.965 en toda la provincia. Capital: suma propia por mesa</span>
+    </div>
+  </section>
+
+  <!-- índice del informe completo -->
+  <section class="band" aria-labelledby="tc" style="padding-top:0">
+    <div class="inner">
+      <span class="eyebrow">El informe completo</span>
+      <h2 id="tc">Lo que trae la <em>Radiografía</em></h2>
+      <p>Esta página muestra una parte. El informe completo baja a cada una de las 662 mesas y termina con conclusiones en criollo, listas para usar en una campaña o en una gestión.</p>
+      <div class="toc" id="toc"></div>
+    </div>
+  </section>
+
+  <!-- pedido: banda Celeste -->
+  <section class="band celeste" aria-labelledby="t9">
+    <div class="inner">
+      <span class="eyebrow" style="color:var(--papel)">Para tu distrito</span>
+      <h2 id="t9">¿Querés saber dónde se gana <span style="color:var(--tinta)">tu ciudad</span>?</h2>
+      <p>Hago el mismo análisis para cualquier municipio o provincia, con los datos oficiales de cada elección. Trabajo con espacios de todos los colores, con el mismo criterio y la fuente siempre a la vista.</p>
+      <ul>
+        <li>Resultados históricos y participación, mesa por mesa.</li>
+        <li>Mapa por escuela, por circuito y por barrio.</li>
+        <li>Conclusiones en criollo y una devolución en una charla.</li>
+      </ul>
+      <div class="acc">
+        <a class="btn" href="https://instagram.com/maiencriollo">Escribime por Instagram</a>
+        <span class="handle" id="handle">@maiencriollo</span>
+        <button type="button" id="copiar">Copiar usuario</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="band fuentes" aria-labelledby="t10">
+    <div class="inner" style="gap:.8rem">
+      <h3 id="t10">Fuentes y método</h3>
+      <ul>
+        <li>Resultados oficiales de gobernador (provincia) e intendente y concejales (Neuquén capital): escrutinio definitivo de la Junta Electoral Provincial, Acuerdo 406/23 y sus Anexos I y II (<a href="https://www.jusneuquen.gov.ar/elecciones-anteriores/">Justicia Electoral de Neuquén, elecciones anteriores</a>).</li>
+        <li>Gobernador en la capital, mapa y cortes: escrutinio definitivo por mesa de la misma Junta, sumado para las mesas de la capital según el listado oficial de mesas por establecimiento. En las mesas de argentinos, gobernador e intendente suman los mismos votos (172.196), porque cada persona vota en todas las categorías de la boleta. Los votos nulos no figuran por mesa.</li>
+        <li>"Votaron a Gaido y no a Koopmann": 72.825 votos de Gaido menos 50.641 de Koopmann en las 651 mesas de argentinos. Es la cantidad mínima de personas que hicieron ese corte: pudo haber más, compensadas por gente que cortó al revés.</li>
+        <li>Los candidatos suman los votos de todas las listas que los llevaban, según el Acuerdo 406/23 (por ejemplo, Figueroa: Comunidad, Desarrollo Ciudadano, PRO, Avanzar, Arriba Neuquén, Nuevo Compromiso Neuquino, Frente Social por la Dignidad, Partido Socialista y Frente Grande).</li>
+        <li>Ubicación de las escuelas: OpenStreetMap (Nominatim) a partir de la dirección de la Junta; contorno del ejido: OpenStreetMap. Algunas quedaron ubicadas por la calle y no por el número exacto. Las escuelas sin ubicar cuentan en todos los totales.</li>
+        <li>Elaboración y análisis: Maia Fleischman.</li>
+      </ul>
+      <footer>
+        <span>Maia Fleischman · Mai en criollo · La política, explicada en criollo</span>
+        <a href="https://instagram.com/maiencriollo">@maiencriollo</a>
+      </footer>
+    </div>
+  </section>
+</main>
+
+<script>window.NQ={"w":1000,"h":626.4,"contorno":"M-980.4,-1187.1L22.8,-170.7L54.1,-139.0L106.2,-85.1L175.6,-13.2L-35.5,194.1L52.7,285.4L256.2,491.8L261.8,506.7L293.6,541.0L311.0,551.6L322.3,554.8L326.2,555.0L329.7,554.8L342.4,551.5L383.4,530.6L386.5,530.0L389.6,529.7L392.5,529.8L396.2,530.4L398.9,531.4L401.1,532.6L410.4,543.1L422.5,552.0L425.8,553.2L429.3,554.3L443.7,555.0L460.1,557.6L469.0,561.3L478.7,569.5L489.8,575.2L505.0,588.4L515.4,604.5L522.8,610.4L532.9,613.1L560.4,614.5L564.2,615.8L575.8,619.0L594.2,626.5L602.8,627.8L618.3,623.5L643.5,610.7L647.5,609.0L652.6,607.5L665.7,605.8L693.2,607.3L704.8,603.9L712.0,595.0L713.6,591.0L714.3,586.4L714.3,582.0L713.7,577.7L712.5,573.5L701.5,554.0L699.3,543.4L699.2,540.2L699.6,537.7L704.0,534.1L717.1,534.5L727.3,531.7L750.5,516.3L761.8,514.2L774.4,515.7L794.6,525.8L797.5,528.5L798.8,530.1L803.5,541.3L827.9,553.9L850.5,558.4L866.4,553.8L876.5,548.6L887.5,531.3L897.1,518.9L901.9,515.7L908.3,515.1L910.0,515.4L912.2,516.3L918.1,523.0L935.2,560.1L958.3,580.3L966.5,585.6L968.1,587.3L970.0,589.8L973.4,601.2L972.3,612.5L975.0,617.7L981.2,623.5L983.2,625.1L998.8,632.5L1009.4,633.5L1019.2,632.8L997.0,621.2L994.4,619.0L992.7,616.8L991.6,614.8L991.2,612.9L988.1,587.7L982.0,574.9L969.5,560.5L953.9,546.5L946.1,532.8L938.9,524.8L939.2,516.2L943.8,509.3L953.5,506.8L974.1,510.9L976.8,510.7L979.5,510.1L981.7,509.0L984.1,507.1L996.9,491.7L998.0,489.7L998.3,488.3L996.8,478.1L991.2,469.8L989.1,468.2L986.9,466.9L975.4,463.9L962.0,458.5L957.1,454.0L954.5,448.8L953.6,439.2L963.8,412.0L964.0,401.2L962.7,393.7L961.8,392.1L960.6,390.5L956.0,387.1L927.6,376.6L919.9,371.0L906.1,355.7L882.0,318.3L853.2,306.6L843.2,301.0L838.1,295.6L831.1,291.4L818.8,286.6L799.9,276.2L797.4,265.4L795.8,247.4L790.3,232.5L786.0,189.0L783.5,179.7L782.2,167.9L778.3,163.2L756.1,150.8L749.8,143.2L749.0,141.0L748.8,139.2L749.8,105.2L747.4,91.8L742.5,84.1L731.9,79.3L715.0,61.5L705.2,56.5L697.6,56.5L682.8,69.8L681.1,70.4L679.3,70.6L673.7,68.7L668.7,64.4L664.9,58.0L657.3,57.1L640.6,45.5L631.8,36.2L621.9,29.4L615.1,20.8L612.4,21.1L571.1,-22.1L562.1,-23.5L556.0,-20.1L549.8,-20.9L543.9,-18.8L522.3,-63.3L495.5,-109.9L468.9,-86.7L398.2,-13.0L82.6,-319.9L-445.5,-851.0L-873.6,-1295.5L-980.4,-1187.1Z","e":[{"n":"Escuela 103","d":"Perticone 1831","b":"Eugenio Perticone","x":830.8,"y":387.6,"m":5,"gaido":556,"pelaez":282,"artaza":153,"lagunas":58,"figueroa":436,"koopmann":393,"rioseco":114,"eguia":184,"cervi":69,"jure":65,"bl_i":120,"bl_g":57,"tot_g":1318},{"n":"Escuela 136","d":"Chocon 2575","b":"","x":878.0,"y":459.1,"m":6,"gaido":704,"pelaez":365,"artaza":190,"lagunas":61,"figueroa":560,"koopmann":487,"rioseco":140,"eguia":213,"cervi":85,"jure":72,"bl_i":113,"bl_g":62,"tot_g":1619},{"n":"Colegio Arturo Illia","d":"Obreros Argentinos 86","b":"","x":null,"y":null,"m":7,"gaido":799,"pelaez":388,"artaza":239,"lagunas":86,"figueroa":616,"koopmann":555,"rioseco":184,"eguia":265,"cervi":112,"jure":85,"bl_i":162,"bl_g":81,"tot_g":1899},{"n":"Jean Piaget","d":"Famailla 2700","b":"Famaillá","x":890.2,"y":352.6,"m":8,"gaido":960,"pelaez":456,"artaza":252,"lagunas":109,"figueroa":748,"koopmann":613,"rioseco":200,"eguia":308,"cervi":115,"jure":100,"bl_i":164,"bl_g":70,"tot_g":2155},{"n":"Escuela Cristiana Evangelica","d":"Ricchieri 1334","b":"","x":789.6,"y":408.7,"m":8,"gaido":924,"pelaez":454,"artaza":253,"lagunas":118,"figueroa":721,"koopmann":627,"rioseco":200,"eguia":322,"cervi":80,"jure":114,"bl_i":148,"bl_g":75,"tot_g":2145},{"n":"CPEM 41","d":"Ricchieri 1085","b":"","x":789.6,"y":408.7,"m":8,"gaido":849,"pelaez":451,"artaza":237,"lagunas":108,"figueroa":723,"koopmann":576,"rioseco":176,"eguia":271,"cervi":100,"jure":100,"bl_i":136,"bl_g":68,"tot_g":2015},{"n":"Escuela 180","d":"Ricchieri 1095","b":"","x":789.6,"y":408.7,"m":6,"gaido":613,"pelaez":326,"artaza":188,"lagunas":88,"figueroa":516,"koopmann":402,"rioseco":152,"eguia":210,"cervi":78,"jure":79,"bl_i":118,"bl_g":66,"tot_g":1505},{"n":"Colegio Lider","d":"Ricchieri 435","b":"La Familia","x":728.6,"y":414.5,"m":7,"gaido":747,"pelaez":382,"artaza":215,"lagunas":90,"figueroa":636,"koopmann":497,"rioseco":139,"eguia":270,"cervi":80,"jure":92,"bl_i":127,"bl_g":64,"tot_g":1779},{"n":"EPET 8","d":"Perticone 55","b":"","x":700.5,"y":395.9,"m":8,"gaido":793,"pelaez":491,"artaza":205,"lagunas":102,"figueroa":742,"koopmann":545,"rioseco":167,"eguia":234,"cervi":118,"jure":91,"bl_i":157,"bl_g":71,"tot_g":1971},{"n":"Escuela 207","d":"Bahia Blanca 1101","b":"La Familia","x":738.5,"y":440.0,"m":7,"gaido":685,"pelaez":442,"artaza":191,"lagunas":89,"figueroa":631,"koopmann":486,"rioseco":151,"eguia":227,"cervi":100,"jure":79,"bl_i":123,"bl_g":61,"tot_g":1737},{"n":"Escuela 56","d":"Libertad 325","b":"","x":721.3,"y":408.6,"m":7,"gaido":702,"pelaez":463,"artaza":174,"lagunas":95,"figueroa":644,"koopmann":519,"rioseco":156,"eguia":206,"cervi":107,"jure":70,"bl_i":116,"bl_g":61,"tot_g":1766},{"n":"Escuela 82","d":"Av. Olascoaga 1285","b":"","x":693.4,"y":451.8,"m":8,"gaido":816,"pelaez":488,"artaza":212,"lagunas":118,"figueroa":718,"koopmann":586,"rioseco":154,"eguia":244,"cervi":122,"jure":119,"bl_i":136,"bl_g":64,"tot_g":2012},{"n":"CPEM N° 34","d":"Jose Domene 345","b":"","x":670.4,"y":505.6,"m":6,"gaido":605,"pelaez":397,"artaza":158,"lagunas":78,"figueroa":569,"koopmann":402,"rioseco":115,"eguia":181,"cervi":88,"jure":70,"bl_i":95,"bl_g":52,"tot_g":1479},{"n":"Escuela 182","d":"Jose Domene 255","b":"","x":675.5,"y":505.6,"m":4,"gaido":413,"pelaez":245,"artaza":116,"lagunas":51,"figueroa":370,"koopmann":292,"rioseco":83,"eguia":130,"cervi":51,"jure":46,"bl_i":67,"bl_g":41,"tot_g":1013},{"n":"CPEM 64","d":"Perito Moreno 254","b":"Perito Moreno","x":715.1,"y":383.2,"m":3,"gaido":209,"pelaez":146,"artaza":59,"lagunas":18,"figueroa":190,"koopmann":145,"rioseco":48,"eguia":66,"cervi":44,"jure":24,"bl_i":40,"bl_g":29,"tot_g":546},{"n":"Escuela 67","d":"Aguado 1545","b":"Aguado","x":806.8,"y":367.2,"m":6,"gaido":619,"pelaez":329,"artaza":172,"lagunas":62,"figueroa":492,"koopmann":424,"rioseco":141,"eguia":187,"cervi":73,"jure":49,"bl_i":86,"bl_g":51,"tot_g":1417},{"n":"Col. San Jose Obrero","d":"Primeros Pobladores 1323","b":"Moreno","x":791.4,"y":364.5,"m":5,"gaido":464,"pelaez":308,"artaza":139,"lagunas":58,"figueroa":435,"koopmann":339,"rioseco":110,"eguia":164,"cervi":79,"jure":52,"bl_i":107,"bl_g":48,"tot_g":1229},{"n":"CPEM 19","d":"Borlenghi 450","b":"","x":823.5,"y":332.7,"m":5,"gaido":483,"pelaez":378,"artaza":118,"lagunas":87,"figueroa":474,"koopmann":359,"rioseco":95,"eguia":149,"cervi":110,"jure":80,"bl_i":80,"bl_g":41,"tot_g":1308},{"n":"Escuela 235","d":"Cnel Suarez 1875","b":"Sapere","x":837.6,"y":329.7,"m":7,"gaido":795,"pelaez":468,"artaza":169,"lagunas":96,"figueroa":633,"koopmann":562,"rioseco":149,"eguia":199,"cervi":155,"jure":87,"bl_i":103,"bl_g":58,"tot_g":1845},{"n":"Inst. Form. Docente 6","d":"Illia 695","b":"","x":771.3,"y":315.9,"m":6,"gaido":657,"pelaez":404,"artaza":156,"lagunas":74,"figueroa":541,"koopmann":475,"rioseco":119,"eguia":199,"cervi":117,"jure":78,"bl_i":106,"bl_g":46,"tot_g":1577},{"n":"Escuela Sta Genoveva","d":"Amancay 620","b":"YPF","x":782.6,"y":316.7,"m":5,"gaido":555,"pelaez":333,"artaza":119,"lagunas":66,"figueroa":462,"koopmann":401,"rioseco":94,"eguia":154,"cervi":90,"jure":62,"bl_i":75,"bl_g":42,"tot_g":1305},{"n":"Colegio A.M.E.N","d":"Amancay 1075","b":"YPF","x":788.5,"y":292.2,"m":7,"gaido":719,"pelaez":458,"artaza":194,"lagunas":84,"figueroa":615,"koopmann":515,"rioseco":151,"eguia":234,"cervi":130,"jure":82,"bl_i":93,"bl_g":50,"tot_g":1781},{"n":"Esc Gral San Martin","d":"Av. Argentina 935","b":"","x":701.5,"y":297.0,"m":10,"gaido":979,"pelaez":702,"artaza":234,"lagunas":98,"figueroa":875,"koopmann":736,"rioseco":153,"eguia":281,"cervi":266,"jure":90,"bl_i":149,"bl_g":88,"tot_g":2491},{"n":"Escuela 2","d":"Av. San Juan 50","b":"San Juan","x":701.4,"y":300.3,"m":7,"gaido":698,"pelaez":456,"artaza":146,"lagunas":85,"figueroa":560,"koopmann":531,"rioseco":119,"eguia":164,"cervi":198,"jure":79,"bl_i":77,"bl_g":57,"tot_g":1708},{"n":"Colegio Adventista Neuquen","d":"Islas Malvinas 853","b":"YPF","x":758.4,"y":315.9,"m":7,"gaido":741,"pelaez":487,"artaza":150,"lagunas":50,"figueroa":603,"koopmann":587,"rioseco":106,"eguia":160,"cervi":188,"jure":52,"bl_i":74,"bl_g":40,"tot_g":1738},{"n":"CPEM. 46","d":"Maestros Neuquinos 1011","b":"Área Centro Este","x":723.2,"y":303.9,"m":5,"gaido":499,"pelaez":356,"artaza":97,"lagunas":51,"figueroa":440,"koopmann":383,"rioseco":81,"eguia":108,"cervi":125,"jure":59,"bl_i":63,"bl_g":34,"tot_g":1230},{"n":"EPET 14","d":"Santa Fe 1020","b":"","x":708.9,"y":290.2,"m":5,"gaido":469,"pelaez":363,"artaza":131,"lagunas":40,"figueroa":485,"koopmann":351,"rioseco":94,"eguia":131,"cervi":112,"jure":49,"bl_i":59,"bl_g":37,"tot_g":1259},{"n":"Escuela 118","d":"Independendia 920","b":"Independencia","x":764.0,"y":361.5,"m":7,"gaido":688,"pelaez":492,"artaza":141,"lagunas":65,"figueroa":572,"koopmann":522,"rioseco":113,"eguia":174,"cervi":196,"jure":64,"bl_i":84,"bl_g":50,"tot_g":1696},{"n":"Escuela 4","d":"Manfredi Y Cruz Del Eje","b":"Manfredi","x":648.5,"y":205.7,"m":5,"gaido":524,"pelaez":358,"artaza":100,"lagunas":78,"figueroa":476,"koopmann":393,"rioseco":98,"eguia":124,"cervi":110,"jure":63,"bl_i":71,"bl_g":35,"tot_g":1302},{"n":"Escuela 205","d":"Los Pensamientos S/N","b":"Los Pensamientos","x":626.2,"y":222.7,"m":6,"gaido":627,"pelaez":410,"artaza":144,"lagunas":82,"figueroa":556,"koopmann":464,"rioseco":131,"eguia":171,"cervi":108,"jure":74,"bl_i":80,"bl_g":49,"tot_g":1553},{"n":"CPEM 25","d":"Ramos De Espejo 2550","b":"","x":585.3,"y":182.5,"m":8,"gaido":850,"pelaez":562,"artaza":185,"lagunas":100,"figueroa":749,"koopmann":625,"rioseco":148,"eguia":235,"cervi":167,"jure":114,"bl_i":112,"bl_g":58,"tot_g":2097},{"n":"Pablo Vi","d":"Las Flores 1901","b":"Gamma","x":634.0,"y":222.6,"m":5,"gaido":522,"pelaez":357,"artaza":104,"lagunas":68,"figueroa":465,"koopmann":377,"rioseco":107,"eguia":144,"cervi":111,"jure":65,"bl_i":70,"bl_g":40,"tot_g":1311},{"n":"Escuela 201","d":"Belgrano 485","b":"","x":662.4,"y":330.6,"m":7,"gaido":632,"pelaez":504,"artaza":151,"lagunas":50,"figueroa":613,"koopmann":499,"rioseco":96,"eguia":159,"cervi":174,"jure":49,"bl_i":72,"bl_g":39,"tot_g":1631},{"n":"Escuela 125","d":"Roca 850","b":"","x":636.0,"y":344.0,"m":7,"gaido":673,"pelaez":513,"artaza":154,"lagunas":61,"figueroa":642,"koopmann":486,"rioseco":110,"eguia":198,"cervi":156,"jure":63,"bl_i":81,"bl_g":44,"tot_g":1700},{"n":"CPEM N° 12","d":"Matheu 145","b":"Matheu","x":686.9,"y":285.5,"m":7,"gaido":641,"pelaez":516,"artaza":154,"lagunas":68,"figueroa":625,"koopmann":496,"rioseco":121,"eguia":164,"cervi":159,"jure":63,"bl_i":85,"bl_g":53,"tot_g":1683},{"n":"Col. Maria Auxiliadora","d":"Roca 855","b":"Julio Argentino Roca","x":635.3,"y":337.8,"m":8,"gaido":790,"pelaez":555,"artaza":185,"lagunas":84,"figueroa":703,"koopmann":594,"rioseco":135,"eguia":212,"cervi":200,"jure":77,"bl_i":102,"bl_g":51,"tot_g":1973},{"n":"CPEM. 53","d":"Colon 753","b":"Auca Mahuida","x":589.6,"y":290.6,"m":7,"gaido":659,"pelaez":472,"artaza":155,"lagunas":98,"figueroa":613,"koopmann":438,"rioseco":123,"eguia":198,"cervi":168,"jure":98,"bl_i":96,"bl_g":67,"tot_g":1705},{"n":"Escuela Especial 15","d":"Elordi Y Sgto. Cabral","b":"","x":601.6,"y":324.0,"m":4,"gaido":332,"pelaez":260,"artaza":108,"lagunas":35,"figueroa":323,"koopmann":254,"rioseco":82,"eguia":123,"cervi":84,"jure":33,"bl_i":48,"bl_g":27,"tot_g":926},{"n":"CPEM 23","d":"Lainez 140","b":"Área Centro Sur","x":660.0,"y":372.5,"m":8,"gaido":867,"pelaez":493,"artaza":196,"lagunas":97,"figueroa":743,"koopmann":655,"rioseco":196,"eguia":224,"cervi":65,"jure":76,"bl_i":116,"bl_g":63,"tot_g":2022},{"n":"Escuela 232","d":"Alcorta 1100","b":"Bouquet Roldán","x":618.3,"y":383.9,"m":5,"gaido":485,"pelaez":294,"artaza":111,"lagunas":42,"figueroa":449,"koopmann":350,"rioseco":124,"eguia":142,"cervi":35,"jure":41,"bl_i":103,"bl_g":37,"tot_g":1178},{"n":"Escuela 16","d":"Eva Duarte 630","b":"Comercio","x":558.7,"y":408.1,"m":4,"gaido":432,"pelaez":253,"artaza":120,"lagunas":68,"figueroa":421,"koopmann":290,"rioseco":88,"eguia":140,"cervi":48,"jure":59,"bl_i":74,"bl_g":37,"tot_g":1083},{"n":"Escuela 140","d":"Remigio Bosch 1162","b":"","x":609.6,"y":446.5,"m":5,"gaido":593,"pelaez":320,"artaza":136,"lagunas":70,"figueroa":522,"koopmann":405,"rioseco":105,"eguia":149,"cervi":67,"jure":71,"bl_i":91,"bl_g":41,"tot_g":1361},{"n":"EPET. 6","d":"Alfonsina Storni 1141","b":"","x":612.4,"y":479.5,"m":5,"gaido":594,"pelaez":332,"artaza":132,"lagunas":53,"figueroa":491,"koopmann":415,"rioseco":112,"eguia":162,"cervi":67,"jure":52,"bl_i":94,"bl_g":47,"tot_g":1348},{"n":"Colegio Don Bosco","d":"Chaneton 599","b":"Amulén","x":634.8,"y":408.4,"m":10,"gaido":1078,"pelaez":691,"artaza":294,"lagunas":134,"figueroa":1055,"koopmann":731,"rioseco":214,"eguia":316,"cervi":152,"jure":129,"bl_i":181,"bl_g":101,"tot_g":2700},{"n":"Escuela 132","d":"Cacique Purran 450","b":"","x":572.0,"y":398.7,"m":8,"gaido":863,"pelaez":565,"artaza":221,"lagunas":122,"figueroa":821,"koopmann":617,"rioseco":187,"eguia":253,"cervi":100,"jure":120,"bl_i":169,"bl_g":92,"tot_g":2191},{"n":"Escuela 20","d":"Manuel Ruival 1400","b":"","x":643.5,"y":464.1,"m":7,"gaido":826,"pelaez":473,"artaza":189,"lagunas":93,"figueroa":704,"koopmann":589,"rioseco":180,"eguia":228,"cervi":62,"jure":96,"bl_i":140,"bl_g":72,"tot_g":1933},{"n":"EPET. 20","d":"Lanin 2020","b":"","x":544.3,"y":454.2,"m":5,"gaido":550,"pelaez":344,"artaza":140,"lagunas":79,"figueroa":543,"koopmann":369,"rioseco":115,"eguia":179,"cervi":40,"jure":70,"bl_i":103,"bl_g":66,"tot_g":1383},{"n":"Gimnasio - EPET. 20","d":"Lanin Y El Petroleo","b":"","x":544.3,"y":454.2,"m":7,"gaido":750,"pelaez":464,"artaza":204,"lagunas":105,"figueroa":718,"koopmann":507,"rioseco":162,"eguia":252,"cervi":89,"jure":99,"bl_i":137,"bl_g":73,"tot_g":1903},{"n":"Escuela Bellas Artes","d":"Lanin 1948","b":"","x":556.9,"y":429.3,"m":5,"gaido":529,"pelaez":314,"artaza":118,"lagunas":86,"figueroa":442,"koopmann":383,"rioseco":129,"eguia":162,"cervi":65,"jure":73,"bl_i":106,"bl_g":55,"tot_g":1310},{"n":"Escuela 107","d":"Planas 3645","b":"","x":437.3,"y":384.4,"m":6,"gaido":656,"pelaez":368,"artaza":157,"lagunas":75,"figueroa":546,"koopmann":442,"rioseco":143,"eguia":194,"cervi":95,"jure":70,"bl_i":93,"bl_g":42,"tot_g":1533},{"n":"EPET 5","d":"Belgrano 4350","b":"COVICIR","x":388.7,"y":332.1,"m":5,"gaido":540,"pelaez":304,"artaza":153,"lagunas":67,"figueroa":496,"koopmann":336,"rioseco":123,"eguia":172,"cervi":73,"jure":61,"bl_i":74,"bl_g":38,"tot_g":1301},{"n":"Escuela 296","d":"Rodhe 205","b":"TCI","x":373.4,"y":346.2,"m":5,"gaido":515,"pelaez":314,"artaza":147,"lagunas":61,"figueroa":496,"koopmann":328,"rioseco":120,"eguia":181,"cervi":61,"jure":67,"bl_i":66,"bl_g":21,"tot_g":1274},{"n":"Gimnasio - Esc Cristiana De Vida","d":"Godoy 250","b":"San Andrés","x":397.5,"y":342.9,"m":6,"gaido":646,"pelaez":369,"artaza":169,"lagunas":62,"figueroa":569,"koopmann":442,"rioseco":153,"eguia":216,"cervi":73,"jure":61,"bl_i":99,"bl_g":39,"tot_g":1553},{"n":"Escuela 1","d":"Catriel 435","b":"","x":570.6,"y":329.8,"m":8,"gaido":900,"pelaez":432,"artaza":245,"lagunas":143,"figueroa":697,"koopmann":635,"rioseco":236,"eguia":277,"cervi":63,"jure":131,"bl_i":173,"bl_g":99,"tot_g":2141},{"n":"Escuela 195","d":"Catriel 1151","b":"","x":573.6,"y":279.0,"m":7,"gaido":741,"pelaez":404,"artaza":195,"lagunas":110,"figueroa":652,"koopmann":485,"rioseco":219,"eguia":237,"cervi":71,"jure":97,"bl_i":150,"bl_g":68,"tot_g":1831},{"n":"Escuela 309","d":"Hilario Cuadros 2100","b":"Hilario Cuadros","x":546.5,"y":358.4,"m":7,"gaido":749,"pelaez":424,"artaza":200,"lagunas":108,"figueroa":675,"koopmann":487,"rioseco":222,"eguia":229,"cervi":68,"jure":97,"bl_i":165,"bl_g":85,"tot_g":1866},{"n":"Escuela Domingo Savio","d":"Gregorio Martinez 670","b":"Gregorio Martínez","x":573.3,"y":315.3,"m":5,"gaido":583,"pelaez":284,"artaza":149,"lagunas":82,"figueroa":482,"koopmann":382,"rioseco":160,"eguia":166,"cervi":47,"jure":75,"bl_i":109,"bl_g":55,"tot_g":1369},{"n":"Escuela 150","d":"Pringles Y Dr Ramon","b":"Catriel Bis II","x":577.6,"y":283.4,"m":7,"gaido":744,"pelaez":412,"artaza":235,"lagunas":107,"figueroa":656,"koopmann":501,"rioseco":218,"eguia":242,"cervi":58,"jure":112,"bl_i":148,"bl_g":63,"tot_g":1852},{"n":"Escuela 256","d":"Galarza 2451","b":"General Galarza","x":517.2,"y":314.6,"m":5,"gaido":607,"pelaez":327,"artaza":154,"lagunas":63,"figueroa":485,"koopmann":425,"rioseco":138,"eguia":174,"cervi":39,"jure":57,"bl_i":72,"bl_g":37,"tot_g":1355},{"n":"Escuela 181","d":"Varvarco 850","b":"La Unión","x":476.5,"y":298.8,"m":5,"gaido":552,"pelaez":328,"artaza":153,"lagunas":70,"figueroa":509,"koopmann":378,"rioseco":138,"eguia":184,"cervi":44,"jure":56,"bl_i":105,"bl_g":45,"tot_g":1354},{"n":"Escuela 147","d":"Nogoya 2725","b":"Nogoyá","x":509.7,"y":323.5,"m":5,"gaido":577,"pelaez":326,"artaza":137,"lagunas":69,"figueroa":495,"koopmann":404,"rioseco":126,"eguia":162,"cervi":57,"jure":62,"bl_i":91,"bl_g":43,"tot_g":1355},{"n":"EPET 7","d":"Galarza 2625","b":"General Galarza","x":508.3,"y":314.7,"m":5,"gaido":563,"pelaez":336,"artaza":143,"lagunas":61,"figueroa":510,"koopmann":399,"rioseco":116,"eguia":178,"cervi":46,"jure":63,"bl_i":95,"bl_g":34,"tot_g":1348},{"n":"CPEM 47","d":"Rufino Ortega 547","b":"Huiliches","x":454.7,"y":321.3,"m":5,"gaido":547,"pelaez":332,"artaza":150,"lagunas":79,"figueroa":519,"koopmann":383,"rioseco":120,"eguia":163,"cervi":60,"jure":63,"bl_i":107,"bl_g":55,"tot_g":1366},{"n":"Escuela 343","d":"Salcedo 3435","b":"Huiliches","x":451.6,"y":342.7,"m":4,"gaido":448,"pelaez":250,"artaza":100,"lagunas":67,"figueroa":378,"koopmann":315,"rioseco":109,"eguia":128,"cervi":34,"jure":49,"bl_i":58,"bl_g":26,"tot_g":1039},{"n":"CPEM N° 72","d":"Antartida Argentina Y Gob.Peri","b":"","x":null,"y":null,"m":6,"gaido":693,"pelaez":386,"artaza":192,"lagunas":78,"figueroa":581,"koopmann":479,"rioseco":147,"eguia":216,"cervi":70,"jure":73,"bl_i":109,"bl_g":49,"tot_g":1616},{"n":"Polideportivo El Progreso","d":"Antartida Argentina 2380","b":"210 Viviendas Municipales","x":526.9,"y":311.6,"m":6,"gaido":678,"pelaez":389,"artaza":179,"lagunas":89,"figueroa":594,"koopmann":481,"rioseco":144,"eguia":193,"cervi":69,"jure":84,"bl_i":110,"bl_g":58,"tot_g":1626},{"n":"CPEM 26","d":"Calle 5 - Bº G. Alvarez","b":"Calle 5","x":479.0,"y":281.2,"m":5,"gaido":581,"pelaez":269,"artaza":135,"lagunas":98,"figueroa":476,"koopmann":381,"rioseco":200,"eguia":171,"cervi":35,"jure":71,"bl_i":134,"bl_g":63,"tot_g":1401},{"n":"Gimnasio - CPEM 26","d":"Calle 5 - Bº G. Alvarez","b":"Calle 5","x":479.0,"y":281.2,"m":8,"gaido":893,"pelaez":467,"artaza":226,"lagunas":134,"figueroa":750,"koopmann":600,"rioseco":298,"eguia":247,"cervi":45,"jure":138,"bl_i":175,"bl_g":88,"tot_g":2168},{"n":"EPET. 3","d":"Alvarez","b":"Lago Nonthué","x":482.4,"y":273.2,"m":8,"gaido":946,"pelaez":452,"artaza":208,"lagunas":125,"figueroa":785,"koopmann":618,"rioseco":302,"eguia":245,"cervi":41,"jure":119,"bl_i":204,"bl_g":80,"tot_g":2191},{"n":"Escuela 178","d":"Calle 9 Y 18 - B° G Alvarez","b":"Jaime de Nevares","x":577.4,"y":75.3,"m":5,"gaido":592,"pelaez":271,"artaza":145,"lagunas":88,"figueroa":485,"koopmann":415,"rioseco":201,"eguia":157,"cervi":15,"jure":71,"bl_i":126,"bl_g":50,"tot_g":1396},{"n":"Escuela 289","d":"Asmar 1770","b":"Islas Malvinas","x":553.9,"y":320.2,"m":5,"gaido":585,"pelaez":291,"artaza":144,"lagunas":80,"figueroa":500,"koopmann":373,"rioseco":176,"eguia":180,"cervi":22,"jure":84,"bl_i":128,"bl_g":67,"tot_g":1408},{"n":"Escuela 197","d":"Acosta 2290","b":"Acosta","x":534.0,"y":261.4,"m":5,"gaido":605,"pelaez":274,"artaza":126,"lagunas":68,"figueroa":500,"koopmann":401,"rioseco":184,"eguia":144,"cervi":26,"jure":63,"bl_i":117,"bl_g":56,"tot_g":1375},{"n":"CPEM N° 48","d":"Abraham 2135","b":"","x":545.6,"y":240.8,"m":5,"gaido":588,"pelaez":271,"artaza":129,"lagunas":85,"figueroa":490,"koopmann":396,"rioseco":160,"eguia":152,"cervi":39,"jure":73,"bl_i":117,"bl_g":56,"tot_g":1367},{"n":"Escuela 154","d":"Calle 4 - Bº P. Industrial","b":"Gregorio Álvarez","x":508.7,"y":278.0,"m":4,"gaido":530,"pelaez":192,"artaza":97,"lagunas":40,"figueroa":348,"koopmann":389,"rioseco":136,"eguia":124,"cervi":6,"jure":44,"bl_i":99,"bl_g":42,"tot_g":1090},{"n":"CPEM N° 44","d":"Industrial","b":"","x":null,"y":null,"m":7,"gaido":877,"pelaez":361,"artaza":181,"lagunas":92,"figueroa":600,"koopmann":641,"rioseco":221,"eguia":227,"cervi":24,"jure":102,"bl_i":171,"bl_g":84,"tot_g":1902},{"n":"Escuela 366","d":"B° Nueva Esperanza","b":"","x":null,"y":null,"m":5,"gaido":530,"pelaez":290,"artaza":95,"lagunas":32,"figueroa":461,"koopmann":351,"rioseco":241,"eguia":106,"cervi":19,"jure":36,"bl_i":152,"bl_g":62,"tot_g":1283},{"n":"Escuela 362","d":"Nestor Barros S/N Bº Z1","b":"Z1","x":296.5,"y":128.3,"m":5,"gaido":640,"pelaez":264,"artaza":119,"lagunas":88,"figueroa":454,"koopmann":443,"rioseco":192,"eguia":136,"cervi":13,"jure":86,"bl_i":126,"bl_g":56,"tot_g":1381},{"n":"Escuela 347","d":"Cabellera Del Frio 2300","b":"Salud Pública","x":605.9,"y":179.3,"m":5,"gaido":631,"pelaez":225,"artaza":134,"lagunas":96,"figueroa":443,"koopmann":442,"rioseco":184,"eguia":162,"cervi":14,"jure":92,"bl_i":146,"bl_g":61,"tot_g":1399},{"n":"CPEM N° 69","d":"Xv","b":"","x":null,"y":null,"m":7,"gaido":898,"pelaez":375,"artaza":190,"lagunas":112,"figueroa":664,"koopmann":625,"rioseco":268,"eguia":204,"cervi":23,"jure":121,"bl_i":189,"bl_g":79,"tot_g":1984},{"n":"Saf 1","d":"Belgrano","b":"Auca Mahuida","x":610.6,"y":333.8,"m":8,"gaido":1010,"pelaez":393,"artaza":206,"lagunas":127,"figueroa":688,"koopmann":733,"rioseco":282,"eguia":238,"cervi":25,"jure":129,"bl_i":236,"bl_g":118,"tot_g":2215},{"n":"Escuela 311","d":"Necochea 2030","b":"Toma Argentina","x":309.3,"y":216.9,"m":5,"gaido":612,"pelaez":283,"artaza":120,"lagunas":96,"figueroa":509,"koopmann":418,"rioseco":160,"eguia":123,"cervi":29,"jure":90,"bl_i":122,"bl_g":49,"tot_g":1378},{"n":"Escuela 200","d":"Rodhe 1360","b":"","x":365.7,"y":261.4,"m":6,"gaido":727,"pelaez":345,"artaza":172,"lagunas":100,"figueroa":549,"koopmann":505,"rioseco":210,"eguia":208,"cervi":32,"jure":108,"bl_i":148,"bl_g":77,"tot_g":1690},{"n":"EPET. 17","d":"Buffolo Y Quimey","b":"","x":null,"y":null,"m":6,"gaido":787,"pelaez":296,"artaza":173,"lagunas":93,"figueroa":584,"koopmann":536,"rioseco":195,"eguia":196,"cervi":20,"jure":103,"bl_i":161,"bl_g":71,"tot_g":1705},{"n":"Escuela 312","d":"Venado Tuerto 2080","b":"El Obrador","x":361.2,"y":216.4,"m":6,"gaido":745,"pelaez":344,"artaza":152,"lagunas":101,"figueroa":587,"koopmann":505,"rioseco":214,"eguia":172,"cervi":29,"jure":100,"bl_i":153,"bl_g":71,"tot_g":1678},{"n":"Escuela 295","d":"Las Gaviotas 1695","b":"Las Gaviotas","x":387.3,"y":242.9,"m":5,"gaido":615,"pelaez":301,"artaza":123,"lagunas":91,"figueroa":504,"koopmann":396,"rioseco":157,"eguia":150,"cervi":35,"jure":88,"bl_i":126,"bl_g":72,"tot_g":1403},{"n":"Escuela 336","d":"Lago Viedma 4745","b":"","x":359.9,"y":218.9,"m":5,"gaido":632,"pelaez":281,"artaza":152,"lagunas":87,"figueroa":508,"koopmann":414,"rioseco":185,"eguia":160,"cervi":23,"jure":90,"bl_i":112,"bl_g":56,"tot_g":1440},{"n":"Escuela 348","d":"Casimiro Gomez 2200","b":"Cuenca XV","x":330.3,"y":198.6,"m":5,"gaido":626,"pelaez":276,"artaza":153,"lagunas":77,"figueroa":470,"koopmann":404,"rioseco":150,"eguia":177,"cervi":27,"jure":76,"bl_i":125,"bl_g":65,"tot_g":1372},{"n":"Escuela 202","d":"Mario Centeno 3455","b":"Maronese","x":450.3,"y":273.1,"m":6,"gaido":733,"pelaez":401,"artaza":145,"lagunas":98,"figueroa":631,"koopmann":545,"rioseco":161,"eguia":173,"cervi":60,"jure":77,"bl_i":126,"bl_g":54,"tot_g":1702},{"n":"Escuela 196","d":"Kilka 3402","b":"SUPE","x":454.6,"y":247.9,"m":7,"gaido":934,"pelaez":427,"artaza":179,"lagunas":92,"figueroa":695,"koopmann":643,"rioseco":206,"eguia":207,"cervi":52,"jure":98,"bl_i":132,"bl_g":78,"tot_g":1980},{"n":"Escuela 298","d":"Reconquista 1498","b":"Maronese","x":410.1,"y":253.6,"m":6,"gaido":738,"pelaez":384,"artaza":169,"lagunas":90,"figueroa":638,"koopmann":515,"rioseco":157,"eguia":201,"cervi":41,"jure":80,"bl_i":139,"bl_g":63,"tot_g":1696},{"n":"Alvarez","d":"Gregorio Alvarez","b":"Gregorio Álvarez","x":489.2,"y":279.8,"m":8,"gaido":982,"pelaez":514,"artaza":217,"lagunas":111,"figueroa":817,"koopmann":650,"rioseco":239,"eguia":254,"cervi":60,"jure":131,"bl_i":138,"bl_g":62,"tot_g":2214},{"n":"Escuela 280","d":"Belgrano 4575","b":"COVICIR","x":372.1,"y":329.5,"m":4,"gaido":506,"pelaez":266,"artaza":103,"lagunas":58,"figueroa":434,"koopmann":351,"rioseco":92,"eguia":127,"cervi":16,"jure":51,"bl_i":91,"bl_g":40,"tot_g":1113},{"n":"Escuela 190","d":"Casimiro Gomez 1551","b":"Casimiro Gómez","x":330.4,"y":249.4,"m":6,"gaido":745,"pelaez":376,"artaza":159,"lagunas":81,"figueroa":644,"koopmann":485,"rioseco":170,"eguia":196,"cervi":36,"jure":93,"bl_i":139,"bl_g":53,"tot_g":1680},{"n":"Escuela 193","d":"Las Gaviotas 1070","b":"Las Gaviotas","x":379.9,"y":284.3,"m":5,"gaido":610,"pelaez":323,"artaza":120,"lagunas":73,"figueroa":547,"koopmann":406,"rioseco":152,"eguia":147,"cervi":23,"jure":68,"bl_i":108,"bl_g":48,"tot_g":1394},{"n":"CPEM 54","d":"Castelli 4475","b":"","x":379.9,"y":286.9,"m":6,"gaido":784,"pelaez":359,"artaza":149,"lagunas":74,"figueroa":679,"koopmann":486,"rioseco":170,"eguia":194,"cervi":31,"jure":62,"bl_i":141,"bl_g":57,"tot_g":1680},{"n":"Escuela 199","d":"Dr. Ramon 4367","b":"Gregorio Álvarez","x":470.9,"y":276.4,"m":5,"gaido":679,"pelaez":278,"artaza":151,"lagunas":66,"figueroa":518,"koopmann":468,"rioseco":134,"eguia":161,"cervi":32,"jure":62,"bl_i":118,"bl_g":43,"tot_g":1418},{"n":"Saf B. San Lorenzo","d":"Rodhe Y Pastor Pluis","b":"Metrobús Neuquén","x":371.9,"y":259.8,"m":6,"gaido":736,"pelaez":416,"artaza":154,"lagunas":81,"figueroa":651,"koopmann":517,"rioseco":161,"eguia":186,"cervi":30,"jure":73,"bl_i":142,"bl_g":59,"tot_g":1678},{"n":"Escuela 115","d":"Castelli 4851","b":"Juan José Castelli","x":350.5,"y":285.2,"m":5,"gaido":636,"pelaez":317,"artaza":165,"lagunas":75,"figueroa":551,"koopmann":404,"rioseco":151,"eguia":191,"cervi":30,"jure":65,"bl_i":102,"bl_g":39,"tot_g":1431},{"n":"Colegio Neuquen Oeste","d":"Antartida Argentina 3903","b":"San Lorenzo Sur","x":419.0,"y":311.5,"m":9,"gaido":1169,"pelaez":513,"artaza":268,"lagunas":114,"figueroa":960,"koopmann":763,"rioseco":229,"eguia":319,"cervi":33,"jure":92,"bl_i":176,"bl_g":70,"tot_g":2469},{"n":"Escuela 356","d":"Gervasoni Y El Bailecito","b":"Los Hornos","x":202.9,"y":189.4,"m":6,"gaido":721,"pelaez":324,"artaza":150,"lagunas":88,"figueroa":640,"koopmann":453,"rioseco":150,"eguia":169,"cervi":31,"jure":92,"bl_i":150,"bl_g":64,"tot_g":1601},{"n":"Espacio Rakizuam","d":"Almafuerte","b":"","x":null,"y":null,"m":9,"gaido":1051,"pelaez":488,"artaza":222,"lagunas":140,"figueroa":920,"koopmann":702,"rioseco":257,"eguia":259,"cervi":39,"jure":129,"bl_i":231,"bl_g":96,"tot_g":2403},{"n":"CPEM 29","d":"San Martin 5202","b":"","x":331.5,"y":364.2,"m":7,"gaido":761,"pelaez":400,"artaza":195,"lagunas":97,"figueroa":610,"koopmann":547,"rioseco":223,"eguia":213,"cervi":85,"jure":87,"bl_i":154,"bl_g":64,"tot_g":1831},{"n":"Escuela 101","d":"Planas 5615","b":"","x":301.9,"y":374.3,"m":7,"gaido":799,"pelaez":405,"artaza":197,"lagunas":89,"figueroa":645,"koopmann":533,"rioseco":180,"eguia":247,"cervi":71,"jure":86,"bl_i":126,"bl_g":64,"tot_g":1827},{"n":"Escuela 245","d":"Bustos Perez 750","b":"José Bustos Pérez","x":375.9,"y":410.8,"m":6,"gaido":723,"pelaez":366,"artaza":155,"lagunas":62,"figueroa":608,"koopmann":511,"rioseco":172,"eguia":178,"cervi":52,"jure":62,"bl_i":161,"bl_g":61,"tot_g":1645},{"n":"CPEM. 49","d":"Bustos Perez 710","b":"","x":372.4,"y":410.8,"m":5,"gaido":617,"pelaez":302,"artaza":143,"lagunas":53,"figueroa":507,"koopmann":424,"rioseco":150,"eguia":159,"cervi":37,"jure":66,"bl_i":114,"bl_g":53,"tot_g":1397},{"n":"C.E.F. 13","d":"Bustos Perez 784","b":"José Bustos Pérez","x":379.8,"y":413.5,"m":8,"gaido":954,"pelaez":500,"artaza":230,"lagunas":84,"figueroa":789,"koopmann":703,"rioseco":204,"eguia":271,"cervi":56,"jure":80,"bl_i":189,"bl_g":92,"tot_g":2196}],"ext":{"m":11,"gaido":619,"pelaez":230,"artaza":61,"lagunas":46,"bl_i":36,"tot_i":1157}};</script>
+<script>
+const fmt = n => Math.round(n).toLocaleString("es-AR");
+const dec = (n, d = 1) => n.toLocaleString("es-AR", { minimumFractionDigits:d, maximumFractionDigits:d });
+const QUIETO = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const NQ = window.NQ, E = NQ.e, NS = "http://www.w3.org/2000/svg";
+const S = k => E.reduce((a, e) => a + e[k], 0);
+const T = {}; ["gaido","pelaez","artaza","lagunas","figueroa","koopmann","rioseco","eguia","cervi","jure","bl_i","bl_g","tot_g"].forEach(k => T[k] = S(k));
+const AF_G = T.tot_g - T.bl_g; // votos afirmativos a gobernador en la capital
+const C = { com:"var(--com)", mpn:"var(--mpn)", cum:"var(--cum)", otros:"var(--otros)" };
+
+// portada
+document.getElementById("h-fig").textContent = `${dec(T.figueroa / AF_G * 100, 2)} %`;
+const DIF = T.gaido - T.koopmann, cuenta = document.getElementById("cuenta");
+cuenta.textContent = fmt(DIF);
+// la cifra queda fija desde el primer cuadro (sin cuenta animada), así se lee bien en miniaturas y capturas
+
+// los dos lados: gobernador (suma propia, capital) e intendente (oficial, capital)
+const pg = v => v / AF_G * 100;
+const FILAS = [
+  ["MPN y aliados", ["Koopmann", pg(T.koopmann)], ["Gaido", 45.77], C.mpn],
+  ["Comunidad y aliados", ["Figueroa", pg(T.figueroa)], ["Peláez", 25.21], C.com],
+  ["Cumplir", ["Eguía", pg(T.eguia)], ["Artaza", 10.89], C.cum],
+  ["Frente de Todos y aliados", ["Rioseco", pg(T.rioseco)], ["D. Figueroa, Salaburu y Maletti, separados", 2.89 + 3.22 + 2.49], C.otros],
+  ["Frente de Izquierda", ["Jure", pg(T.jure)], ["Lagunas", 5.50], C.otros],
+  ["Juntos por el Cambio Neuquén", ["Cervi", pg(T.cervi)], ["Todero", 2.99], C.otros],
+];
+const MAXP = 50;
+document.getElementById("mariposa").innerHTML = FILAS.map(([l, [gn, gv], [iN, iv], c]) => `
+  <div class="m-row"><div class="m-side izq"><span class="m-name">${gn}</span><span class="m-bar"><i style="width:${(gv / MAXP * 78).toFixed(1)}%;background:${c}"></i><b>${dec(gv)} %</b></span></div>
+  <div class="m-lbl">${l}</div>
+  <div class="m-side"><span class="m-name">${iN}</span><span class="m-bar"><i style="width:${(iv / MAXP * 78).toFixed(1)}%;background:${c}"></i><b>${dec(iv)} %</b></span></div></div>`).join("");
+
+// el mapa
+const svg = document.getElementById("mapa");
+svg.setAttribute("viewBox", `0 0 ${NQ.w} ${NQ.h}`);
+const mk = (t, a) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); return e; };
+svg.append(mk("path", { d:NQ.contorno, class:"ejido" }));
+const rio1 = mk("text", { x:NQ.w * .40, y:NQ.h - 14, class:"rio-txt", "text-anchor":"middle" }); rio1.textContent = "Río Limay"; svg.append(rio1);
+const rio2 = mk("text", { x:NQ.w - 16, y:NQ.h * .42, class:"rio-txt", "text-anchor":"middle", transform:`rotate(90 ${NQ.w - 16} ${NQ.h * .42})` }); rio2.textContent = "Río Neuquén"; svg.append(rio2);
+const capa = mk("g", {}); svg.append(capa);
+const gGan = e => e.figueroa > e.koopmann ? "com" : "mpn", iGan = e => e.gaido > Math.max(e.pelaez, e.artaza) ? "mpn" : "com";
+const corte = e => (e.gaido - e.koopmann) / e.tot_g * 100;
+const enMapa = E.filter(e => e.x !== null).sort((a, b) => b.tot_g - a.tot_g);
+const rad = e => Math.max(6, Math.sqrt(e.tot_g) * .5);
+let modo = "gan", sel = null;
+const medio = (x, y, r, lado) => lado < 0 ? `M${x},${y - r}A${r},${r} 0 0 0 ${x},${y + r}Z` : `M${x},${y - r}A${r},${r} 0 0 1 ${x},${y + r}Z`;
+const nodos = enMapa.map(e => {
+  const g = mk("g", { class:"esc", tabindex:"0", role:"button", "aria-label":`${e.n}, ${e.d}` }), r = rad(e);
+  const izq = mk("path", { d:medio(e.x, e.y, r, -1) }), der = mk("path", { d:medio(e.x, e.y, r, 1) }), aro = mk("circle", { cx:e.x, cy:e.y, r, class:"aro" });
+  g.append(izq, der, aro); capa.append(g);
+  g.addEventListener("click", () => ficha(e, g)); g.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); ficha(e, g); } });
+  return { e, izq, der };
+});
+const cmin = Math.min(...E.map(corte)), cmax = Math.max(...E.map(corte));
+function pintar() {
+  nodos.forEach(({ e, izq, der }) => {
+    if (modo === "gan") { izq.style.fill = C[gGan(e)]; der.style.fill = C[iGan(e)]; }
+    else { const k = (corte(e) - cmin) / (cmax - cmin), f = `color-mix(in srgb, var(--accent) ${Math.round(20 + k * 80)}%, var(--mapfill))`; izq.style.fill = f; der.style.fill = f; }
+  });
+  document.getElementById("ley").innerHTML = modo === "gan"
+    ? `<span><i style="background:${C.com}"></i>Figueroa / Peláez</span><span><i style="background:${C.mpn}"></i>Koopmann / Gaido</span><span>Izquierda: gobernador · derecha: intendente</span>`
+    : `<span><i style="background:color-mix(in srgb, var(--accent) 20%, var(--mapfill))"></i>${dec(cmin, 0)} puntos</span><span><i style="background:var(--accent)"></i>${dec(cmax, 0)} puntos de Gaido sobre Koopmann</span>`;
+}
+document.querySelectorAll("[data-modo]").forEach(b => b.addEventListener("click", () => {
+  modo = b.dataset.modo; document.querySelectorAll("[data-modo]").forEach(x => x.setAttribute("aria-pressed", x === b)); pintar(); }));
+const fila = (n, v, tot, c) => `<div class="fila"><span>${n}<b>${dec(v / tot * 100)} %</b></span><i style="width:${Math.min(100, v / tot * 100 / .6).toFixed(1)}%;background:${c}"></i></div>`;
+function ficha(e, g) {
+  if (sel) sel.classList.remove("sel"); sel = g; g.classList.add("sel"); capa.append(g);
+  const t = e.tot_g, d = e.gaido - e.koopmann;
+  document.getElementById("ficha").innerHTML = `<span class="eyebrow">${e.m} mesas · ${e.d}</span>
+    <div class="who">${e.n}</div>
+    <p class="small">Gaido sacó <b>${fmt(d)}</b> votos más que Koopmann (${dec(corte(e))} puntos).</p>
+    <div class="mini"><div><span class="cat">Gobernador</span>${fila("Figueroa", e.figueroa, t, C.com)}${fila("Koopmann", e.koopmann, t, C.mpn)}${fila("Eguía", e.eguia, t, C.cum)}</div>
+      <div><span class="cat">Intendente</span>${fila("Gaido", e.gaido, t, C.mpn)}${fila("Peláez", e.pelaez, t, C.com)}${fila("Artaza", e.artaza, t, C.cum)}</div></div>
+    <p class="small muted">${fmt(t)} votos en esta escuela. % sobre el total de votos.</p>
+    <div class="lock"><span class="eyebrow" style="color:var(--accent)">En el informe completo</span>
+      <div class="ghost" aria-hidden="true"><i style="width:80%"></i><i style="width:55%"></i><i style="width:68%"></i></div>
+      <p class="small muted">El resultado de cada mesa de esta escuela, los votos en blanco y los concejales.</p></div>`;
+}
+pintar();
+const ambos = E.filter(e => gGan(e) === "com" && iGan(e) === "mpn");
+document.getElementById("t2-n").textContent = ambos.length;
+const excep = E.filter(e => gGan(e) === "mpn");
+document.getElementById("ficha").innerHTML = `<span class="eyebrow">El dato del mapa</span>
+  <div class="who">Gaido ganó en las ${E.length} escuelas. Figueroa, en ${E.length - excep.length}.</div>
+  <p class="small">Las únicas escuelas donde ganó Koopmann fueron ${excep.map(e => `${e.n} (${e.d})`).join(", ").replace(/, ([^,]*)$/, " y $1")}.</p>
+  <p class="small muted">Tocá una escuela para ver cómo votó.</p>`;
+const sinU = E.filter(e => e.x === null);
+document.getElementById("sin-ubicar").textContent = `${sinU.length} escuelas sin ubicar en el mapa (${sinU.map(e => e.n).join(", ")}): sus votos cuentan en los totales.`;
+
+// de oeste a este
+(() => {
+  const W = 1000, H = 380, L = 50, R = 20, TP = 20, B = 46, y0 = 6, y1 = 20;
+  const xs = enMapa.map(e => e.x), xa = Math.min(...xs), xb = Math.max(...xs);
+  const X = x => L + (x - xa) / (xb - xa) * (W - L - R), Y = v => TP + (y1 - v) / (y1 - y0) * (H - TP - B);
+  const d = document.getElementById("disp"); d.setAttribute("viewBox", `0 0 ${W} ${H}`);
+  let h = "";
+  for (let v = 6; v <= 20; v += 2) h += `<line class="eje" x1="${L}" x2="${W - R}" y1="${Y(v)}" y2="${Y(v)}" stroke-opacity="${v === 6 ? 1 : .45}"/><text x="${L - 8}" y="${Y(v) + 4}" text-anchor="end">${v}</text>`;
+  h += `<text x="${L}" y="${H - 14}">← Oeste</text><text x="${W - R}" y="${H - 14}" text-anchor="end">Este y río Neuquén →</text>`;
+  const cx = X(692); h += `<text x="${cx}" y="${H - 14}" text-anchor="middle">Centro</text>`;
+  const prom = (a, b) => { const s = enMapa.filter(e => e.x >= a && e.x < b); return s.reduce((t, e) => t + corte(e), 0) / s.length; };
+  h += enMapa.map(e => `<circle class="pto" cx="${X(e.x).toFixed(1)}" cy="${Y(corte(e)).toFixed(1)}" r="${(rad(e) * .55).toFixed(1)}"><title>${e.n}: ${dec(corte(e))} puntos</title></circle>`).join("");
+  // promedio de cada zona: la línea arriba de los puntos y el número en una etiqueta con fondo, para que se lea
+  const ZON = [[xa, 420, "Oeste", 19.2], [600, 750, "Centro", 7.4]];
+  ZON.forEach(([a, b, n, yl]) => { const p = prom(a, b), x1 = X(Math.max(a, xa)), x2 = X(b);
+    h += `<line class="prom" x1="${x1}" x2="${x2}" y1="${Y(p)}" y2="${Y(p)}"/><line x1="${(x1 + x2) / 2}" x2="${(x1 + x2) / 2}" y1="${Y(p)}" y2="${Y(yl) + (yl > p ? 8 : -22)}" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="3 3"/>
+      <text class="prom-txt" x="${(x1 + x2) / 2}" y="${Y(yl) + (yl > p ? 0 : 4)}" text-anchor="middle" paint-order="stroke" stroke="var(--hoja)" stroke-width="6">${n}: ${dec(p)} puntos en promedio</text>`; });
+  d.innerHTML = h;
+  document.getElementById("t3-min").textContent = dec(Math.floor(cmin), 0);
+  document.getElementById("t3-max").textContent = dec(Math.ceil(cmax), 0);
+  const po = prom(xa, 420), pc = prom(600, 750);
+  document.getElementById("disp-txt").textContent = `En las escuelas del oeste, Gaido sacó en promedio ${dec(po)} puntos más que Koopmann; en las del centro, ${dec(pc)}. La línea mandarina es el promedio de cada zona.`;
+})();
+
+// los otros cortes
+const PARES = [
+  ["Comunidad", "Figueroa", T.figueroa, "Peláez", T.pelaez, C.com, `Al menos <b>${fmt(T.figueroa - T.pelaez)}</b> personas votaron a Figueroa y no a su candidato a intendente.`],
+  ["Cumplir", "Eguía", T.eguia, "Artaza", T.artaza, C.cum, `Al menos <b>${fmt(T.eguia - T.artaza)}</b> votaron a Eguía para gobernador y a otro para intendente.`],
+  ["En blanco", "Gobernador", T.bl_g, "Intendente", T.bl_i, C.otros, `El doble votó en blanco para intendente: <b>${fmt(T.bl_i - T.bl_g)}</b> más que para gobernador.`],
+];
+document.getElementById("cortes").innerHTML = PARES.map(([t, a, va, b, vb, c, pie]) => `
+  <div class="boleta par"><div class="cabezal"><span>${t}</span></div>
+    <div class="talones"><div><span class="cat">${t === "En blanco" ? "Blanco" : "Gobernador"}</span><span class="m-name">${a}</span><span class="big" style="color:${c}">${fmt(va)}</span></div>
+      <div><span class="cat">${t === "En blanco" ? "Blanco" : "Intendente"}</span><span class="m-name">${b}</span><span class="big" style="color:${c}">${fmt(vb)}</span></div></div>
+    <p class="pie">${pie}</p></div>`).join("");
+document.getElementById("ext-n").textContent = fmt(NQ.ext.tot_i);
+document.getElementById("ext-m").textContent = NQ.ext.m;
+document.getElementById("ext-g").textContent = `${dec(NQ.ext.gaido / (NQ.ext.tot_i - NQ.ext.bl_i) * 100, 0)} %`;
+
+// el Concejo: 18 bancas
+(() => {
+  const B = [["Listas de Gaido (MPN y aliados)", 7, C.mpn], ["Cumplir", 4, C.cum], ["Listas de Peláez (PRO y Comunidad)", 3, C.com], ["Frente de Izquierda", 2, "var(--fg)"], ["Frente de Todos", 1, C.otros], ["Juntos por el Cambio", 1, "color-mix(in srgb, var(--otros) 55%, var(--fg))"]];
+  const cols = B.flatMap(([n, k, c]) => Array(k).fill(c));
+  const filasH = [[5, 135], [6, 197], [7, 259]], pos = [];
+  filasH.forEach(([n, r]) => { for (let i = 0; i < n; i++) { const a = Math.PI - (i / (n - 1)) * Math.PI; pos.push([Math.cos(a) * r, -Math.sin(a) * r, a]); } });
+  pos.sort((p, q) => q[2] - p[2]);
+  const h = document.getElementById("hemi"); h.setAttribute("viewBox", "-292 -292 584 316");
+  h.innerHTML = pos.map(([x, y], i) => `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="24" fill="${cols[i]}" stroke="var(--hoja)" stroke-width="3"/>`).join("")
+    + `<text x="0" y="-14" text-anchor="middle" font-size="72">18</text><text x="0" y="14" text-anchor="middle" font-size="22" style="font-family:var(--f-mono);font-weight:400">mayoría: 10</text>`;
+  document.getElementById("hemi-ley").innerHTML = B.map(([t, k, c]) => `<span><i style="background:${c}"></i>${t}: ${k}</span>`).join("");
+})();
+
+// índice del informe completo
+const CAPS = [
+  ["01", "El corte de boleta", "Cuánto votó cada espacio de los dos lados de la boleta, y cuánta gente cambió.", true],
+  ["02", "Escuela por escuela", "El mapa de las 106 escuelas y dónde se cortó más.", true],
+  ["03", "Mesa por mesa", "El resultado de las 662 mesas, con las que más cortaron.", false],
+  ["04", "Concejales", "Cómo votó cada escuela para el Concejo y qué listas sumaron más que su candidato a intendente.", false],
+  ["05", "El voto en blanco", "Dónde se votó en blanco para intendente y no para gobernador.", false],
+  ["06", "Para cada espacio, rumbo a 2027", "Qué dice el mapa para el MPN, Comunidad, Cumplir y el resto: fortalezas, riesgos y votos a buscar.", false],
+];
+document.getElementById("toc").innerHTML = CAPS.map(([n, t, d, ab]) => `
+  <div class="boleta cap${ab ? " open" : ""}"><span class="n">CAPÍTULO ${n}</span><h3>${t}</h3><p class="small">${d}</p>
+  ${ab ? "" : '<div class="blur" aria-hidden="true"><span style="width:92%"></span><span style="width:74%"></span></div>'}
+  <span class="tag">${ab ? "Muestra en esta página" : "En el informe completo"}</span></div>`).join("");
+
+// copiar usuario
+document.getElementById("copiar").addEventListener("click", async e => {
+  try { await navigator.clipboard.writeText("@maiencriollo"); e.target.textContent = "¡Copiado!"; }
+  catch { const r = document.createRange(); r.selectNodeContents(document.getElementById("handle")); getSelection().removeAllRanges(); getSelection().addRange(r); }
+});
+</script>
+
+</body></html>
